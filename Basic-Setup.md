@@ -41,9 +41,6 @@ To install mysql run the following command
 To check the version of mysql run the following command
 `mysql --version`
 
-After creating the database, DB configuration and other details in the config.php file inside config folder
-Now run the init.php inside config folder
-
 ### Install Redis
 
 Run the following commands to install redis
@@ -54,6 +51,11 @@ Run the following commands to install redis
 To check the redis version run the following command
 `redis-server --versio`
 
+
+### Update config.php
+
+After creating the database, DB configuration and other details in the config.php file inside config folder
+Now run the init.php inside config folder
 
 The application should up by now.
 
