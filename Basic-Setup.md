@@ -57,5 +57,5 @@ To check the redis version run the following command
 After creating the database, DB configuration and other details in the config.php file inside config folder
 Now run the init.php inside config folder
 
-The application should up by now.
+The application should be running now.
 
