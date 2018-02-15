@@ -1,5 +1,3 @@
-# Application Installation
-
 ### Install Apache
 
 To install apache run the following command
