@@ -47,7 +47,7 @@ Run the following commands to install redis
 `sudo apt-get install php-redis`
 
 To check the redis version run the following command
-`redis-server --versio`
+`redis-server --version`
 
 
 ### Update config.php
