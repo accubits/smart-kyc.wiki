@@ -58,3 +58,7 @@ Now run the init.php inside config folder
 
 The application should be running now.
 
+### Update js/config.js
+
+Once the backend configurations are ready, connect the frontend to the backend by changing the ServerApi variable to the project root.
+
