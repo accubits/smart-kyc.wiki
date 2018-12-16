@@ -62,3 +62,14 @@ The application should be running now.
 
 Once the backend configurations are ready, connect the frontend to the backend by changing the ServerApi variable to the project root.
 
+### Add Admin
+
+Use the API http://yourip/users/addAdmin.php for adding a new admin. Please find the parameters for the API below
+
+userRegistration_username
+userRegistration_email
+userRegistration_password
+
+This will create a new admin account in the system.
+
+IMPORTANT: remove this API once you are deploying it in production.
